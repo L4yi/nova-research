@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics Dashboard - NovaResearch AI</title>
+    
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                    </div>
+                    NovaResearch
+                </a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <i data-lucide="layout-grid"></i>
+                    Dashboard
+                </a>
+                <a href="new-research.html" class="nav-item">
+                    <i data-lucide="plus-square"></i>
+                    New Research
+                </a>
+                <a href="projects.html" class="nav-item">
+                    <i data-lucide="folder"></i>
+                    Projects
+                </a>
+                <a href="saved-results.html" class="nav-item">
+                    <i data-lucide="bookmark"></i>
+                    Saved Results
+                </a>
+                <a href="exports.html" class="nav-item">
+                    <i data-lucide="download"></i>
+                    Exports
+                </a>
+                <a href="analytics.html" class="nav-item">
+                    <i data-lucide="bar-chart-3"></i>
+                    Analytics
+                </a>
+                <a href="settings.html" class="nav-item">
+                    <i data-lucide="settings"></i>
+                    Settings
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">JD</div>
+                    <div class="user-info">
+                        <div class="user-name">John Doe</div>
+                        <div class="user-email">john@company.com</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="search-container">
+                    <i data-lucide="search" class="search-icon"></i>
+                    <input type="text" placeholder="Search projects, results...">
+                </div>
+                
+                <div class="header-actions">
+                    <button class="icon-btn theme-toggle" id="theme-toggle">
+                        <i data-lucide="moon" id="theme-icon"></i>
+                    </button>
+                    <button class="icon-btn" aria-label="Notifications">
+                        <i data-lucide="bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+                </div>
+            </header>
+
+            <div class="view-viewport">
+                <div class="view-header">
+                    <div>
+                        <h1>Analytics Dashboard</h1>
+                        <p class="view-subtitle">Comprehensive insights into your research performance</p>
+                    </div>
+                </div>
+
+                <!-- Stats Cards Row -->
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Researches Completed</span>
+                            <div class="metric-icon-wrapper"><i data-lucide="search"></i></div>
+                        </div>
+                        <div class="metric-value">47</div>
+                        <span class="metric-trend trend-up"><i data-lucide="arrow-up-right"></i> +12.5% <span style="color:var(--text-secondary); font-weight:400">from last month</span></span>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Data Extracted</span>
+                            <div class="metric-icon-wrapper" style="background-color:#eff6ff; color:#3b82f6"><i data-lucide="database"></i></div>
+                        </div>
+                        <div class="metric-value">3,291</div>
+                        <span class="metric-trend trend-up"><i data-lucide="arrow-up-right"></i> +23.1% <span style="color:var(--text-secondary); font-weight:400">from last month</span></span>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Average Success Rate</span>
+                            <div class="metric-icon-wrapper" style="background-color:#e0f2fe; color:#0284c7"><i data-lucide="target"></i></div>
+                        </div>
+                        <div class="metric-value">87%</div>
+                        <span class="metric-trend trend-up"><i data-lucide="arrow-up-right"></i> +5.2% <span style="color:var(--text-secondary); font-weight:400">from last month</span></span>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Monthly Growth</span>
+                            <div class="metric-icon-wrapper" style="background-color:#fdf2f8; color:#db2777"><i data-lucide="trending-up"></i></div>
+                        </div>
+                        <div class="metric-value">+18%</div>
+                        <span class="metric-trend trend-down"><i data-lucide="arrow-down-left"></i> -2.3% <span style="color:var(--text-secondary); font-weight:400">from last month</span></span>
+                    </div>
+                </div>
+
+                <!-- Monthly Performance Chart -->
+                <div class="card" style="padding:24px; margin-bottom:20px">
+                    <div style="font-size:15px; font-weight:600; margin-bottom:6px">Monthly Performance</div>
+                    <p style="font-size:12px; color:var(--text-secondary); margin-bottom:24px">Research activity and results over the last 6 months</p>
+                    
+                    <div style="display:flex; gap:16px; height:240px">
+                        <!-- Y Axis labels -->
+                        <div style="display:flex; flex-direction:column; justify-content:space-between; font-size:11px; color:var(--text-secondary); text-align:right; width:30px">
+                            <span>1400</span><span>1050</span><span>700</span><span>350</span><span>0</span>
+                        </div>
+                        <div style="flex-grow:1; display:flex; flex-direction:column; justify-content:space-between; position:relative; border-left:1px solid var(--border-color); border-bottom:1px solid var(--border-color)">
+                            <!-- SVG Wave Graph -->
+                            <svg viewBox="0 0 500 200" width="100%" height="100%" style="overflow:visible">
+                                <path d="M 0 170 C 80 140, 100 110, 180 80 C 260 50, 300 130, 380 90 C 440 60, 480 30, 500 10 L 500 200 L 0 200 Z" fill="rgba(14, 165, 233, 0.15)"></path>
+                                <path d="M 0 170 C 80 140, 100 110, 180 80 C 260 50, 300 130, 380 90 C 440 60, 480 30, 500 10" fill="none" stroke="#0ea5e9" stroke-width="3"></path>
+                            </svg>
+                            <!-- X Axis labels -->
+                            <div style="display:flex; justify-content:space-between; font-size:12px; color:var(--text-secondary); margin-top:8px; width:100%; transform:translateY(20px); position:absolute; bottom:0">
+                                <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lower split charts row -->
+                <div class="charts-grid" style="margin-top:20px">
+                    <div class="chart-card">
+                        <div class="chart-title">Most Searched Industries</div>
+                        <p style="font-size:12px; color:var(--text-secondary); margin-bottom:20px">Top industries by research volume</p>
+                        <div style="display:flex; flex-direction:column; gap:12px; font-size:13px">
+                            <!-- Tech -->
+                            <div>
+                                <div style="display:flex; justify-content:space-between; margin-bottom:4px">
+                                    <span>Technology</span>
+                                    <strong>150 jobs</strong>
+                                </div>
+                                <div style="height:6px; background-color:var(--input-bg); border-radius:4px; overflow:hidden">
+                                    <div style="width:90%; height:100%; background-color:#0ea5e9; border-radius:4px"></div>
+                                </div>
+                            </div>
+                            <!-- Healthcare -->
+                            <div>
+                                <div style="display:flex; justify-content:space-between; margin-bottom:4px">
+                                    <span>Healthcare</span>
+                                    <strong>98 jobs</strong>
+                                </div>
+                                <div style="height:6px; background-color:var(--input-bg); border-radius:4px; overflow:hidden">
+                                    <div style="width:60%; height:100%; background-color:#0ea5e9; border-radius:4px"></div>
+                                </div>
+                            </div>
+                            <!-- Education -->
+                            <div>
+                                <div style="display:flex; justify-content:space-between; margin-bottom:4px">
+                                    <span>Education</span>
+                                    <strong>42 jobs</strong>
+                                </div>
+                                <div style="height:6px; background-color:var(--input-bg); border-radius:4px; overflow:hidden">
+                                    <div style="width:28%; height:100%; background-color:#0ea5e9; border-radius:4px"></div>
+                                </div>
+                            </div>
+                            <!-- Finance -->
+                            <div>
+                                <div style="display:flex; justify-content:space-between; margin-bottom:4px">
+                                    <span>Finance</span>
+                                    <strong>35 jobs</strong>
+                                </div>
+                                <div style="height:6px; background-color:var(--input-bg); border-radius:4px; overflow:hidden">
+                                    <div style="width:22%; height:100%; background-color:#0ea5e9; border-radius:4px"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chart-card">
+                        <div class="chart-title">Success Rate Trends</div>
+                        <p style="font-size:12px; color:var(--text-secondary); margin-bottom:20px">Data quality over time</p>
+                        <div style="display:flex; flex-direction:column; justify-content:space-between; height:130px; font-size:12px; color:var(--text-secondary)">
+                            <div style="display:flex; justify-content:space-between; align-items:flex-end; height:100px; padding:0 20px; border-bottom:1px solid var(--border-color)">
+                                <div style="display:flex; flex-direction:column; align-items:center; gap:4px">
+                                    <span>75%</span>
+                                    <div style="background-color:#10b981; width:20px; height:60px; border-radius:2px 2px 0 0"></div>
+                                    <span style="font-size:10px">Week 1</span>
+                                </div>
+                                <div style="display:flex; flex-direction:column; align-items:center; gap:4px">
+                                    <span>79%</span>
+                                    <div style="background-color:#10b981; width:20px; height:70px; border-radius:2px 2px 0 0"></div>
+                                    <span style="font-size:10px">Week 2</span>
+                                </div>
+                                <div style="display:flex; flex-direction:column; align-items:center; gap:4px">
+                                    <span>83%</span>
+                                    <div style="background-color:#10b981; width:20px; height:80px; border-radius:2px 2px 0 0"></div>
+                                    <span style="font-size:10px">Week 3</span>
+                                </div>
+                                <div style="display:flex; flex-direction:column; align-items:center; gap:4px">
+                                    <span>80%</span>
+                                    <div style="background-color:#10b981; width:20px; height:75px; border-radius:2px 2px 0 0"></div>
+                                    <span style="font-size:10px">Week 4</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom row analytics highlights -->
+                <div class="metrics-grid" style="margin-top:20px">
+                    <div class="metric-card" style="padding:20px">
+                        <span class="metric-title" style="margin-bottom:8px">Average Research Time</span>
+                        <div class="metric-value" style="font-size:22px">8.5 min</div>
+                        <span style="font-size:12px; color:var(--text-secondary)">Per research project</span>
+                    </div>
+                    <div class="metric-card" style="padding:20px">
+                        <span class="metric-title" style="margin-bottom:8px">Data Accuracy</span>
+                        <div class="metric-value" style="font-size:22px" style="color:#10b981">94%</div>
+                        <span style="font-size:12px; color:var(--text-secondary)">Validated email addresses</span>
+                    </div>
+                    <div class="metric-card" style="padding:20px">
+                        <span class="metric-title" style="margin-bottom:8px">Total Websites Scanned</span>
+                        <div class="metric-value" style="font-size:22px">12,847</div>
+                        <span style="font-size:12px; color:var(--text-secondary)">Across all projects</span>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="js/navigation.js"></script>
+</body>
+</html>

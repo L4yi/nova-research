@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details - NovaResearch AI</title>
+    
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                    </div>
+                    NovaResearch
+                </a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <i data-lucide="layout-grid"></i>
+                    Dashboard
+                </a>
+                <a href="new-research.html" class="nav-item">
+                    <i data-lucide="plus-square"></i>
+                    New Research
+                </a>
+                <a href="projects.html" class="nav-item">
+                    <i data-lucide="folder"></i>
+                    Projects
+                </a>
+                <a href="saved-results.html" class="nav-item">
+                    <i data-lucide="bookmark"></i>
+                    Saved Results
+                </a>
+                <a href="exports.html" class="nav-item">
+                    <i data-lucide="download"></i>
+                    Exports
+                </a>
+                <a href="analytics.html" class="nav-item">
+                    <i data-lucide="bar-chart-3"></i>
+                    Analytics
+                </a>
+                <a href="settings.html" class="nav-item">
+                    <i data-lucide="settings"></i>
+                    Settings
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">JD</div>
+                    <div class="user-info">
+                        <div class="user-name">John Doe</div>
+                        <div class="user-email">john@company.com</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="search-container">
+                    <i data-lucide="search" class="search-icon"></i>
+                    <input type="text" placeholder="Search projects, results...">
+                </div>
+                
+                <div class="header-actions">
+                    <button class="icon-btn theme-toggle" id="theme-toggle">
+                        <i data-lucide="moon" id="theme-icon"></i>
+                    </button>
+                    <button class="icon-btn" aria-label="Notifications">
+                        <i data-lucide="bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+                </div>
+            </header>
+
+            <div class="view-viewport">
+                <div class="view-header">
+                    <div>
+                        <h1>Veterinary Hospitals in Texas</h1>
+                        <p class="view-subtitle" style="display:flex; align-items:center; gap:12px; margin-top:4px">
+                            <span class="status-badge status-completed" style="padding: 2px 8px; font-size:11px"><i data-lucide="check-circle" style="width:10px; height:10px"></i> Completed</span>
+                            <span style="font-size:12px; color:var(--text-secondary)"><i data-lucide="clock" style="width:12px; height:12px; vertical-align:middle; margin-right:4px"></i>Completed 2 hours ago</span>
+                            <span style="font-size:12px; color:var(--text-secondary)"><i data-lucide="tag" style="width:12px; height:12px; vertical-align:middle; margin-right:4px"></i>Research ID: RES-2024-0047</span>
+                        </p>
+                    </div>
+                    <div style="display:flex; gap:10px">
+                        <button class="btn btn-secondary"><i data-lucide="share-2"></i> Share</button>
+                        <button class="btn btn-primary" onclick="window.location.href='saved-results.html'"><i data-lucide="eye"></i> View Results</button>
+                    </div>
+                </div>
+
+                <!-- Stats Grid Row -->
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Total Businesses</span>
+                            <div class="metric-icon-wrapper"><i data-lucide="file-text"></i></div>
+                        </div>
+                        <div class="metric-value">247</div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Emails Found</span>
+                            <div class="metric-icon-wrapper" style="background-color:#eff6ff; color:#3b82f6"><i data-lucide="mail"></i></div>
+                        </div>
+                        <div class="metric-value">156</div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Websites Scanned</span>
+                            <div class="metric-icon-wrapper" style="background-color:#f0fdf4; color:#10b981"><i data-lucide="globe"></i></div>
+                        </div>
+                        <div class="metric-value">342</div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Success Rate</span>
+                            <div class="metric-icon-wrapper" style="background-color:#fdf2f8; color:#db2777"><i data-lucide="trending-up"></i></div>
+                        </div>
+                        <div class="metric-value">87%</div>
+                    </div>
+                </div>
+
+                <!-- Breakdowns Row -->
+                <div class="charts-grid">
+                    <div class="chart-card">
+                        <div class="chart-title">Industry Breakdown</div>
+                        <div style="display:flex; flex-direction:column; justify-content:center; align-items:center; height:200px; color:var(--text-secondary)">
+                            <!-- Simulated distribution details -->
+                            <div style="width:100%; display:flex; flex-direction:column; gap:12px; font-size:13px">
+                                <div>
+                                    <div style="display:flex; justify-content:space-between; margin-bottom:4px">
+                                        <span>Veterinary Clinic</span>
+                                        <strong>184 (74.5%)</strong>
+                                    </div>
+                                    <div style="height:6px; background-color:var(--input-bg); border-radius:4px; overflow:hidden">
+                                        <div style="width:74%; height:100%; background-color:#0ea5e9; border-radius:4px"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div style="display:flex; justify-content:space-between; margin-bottom:4px">
+                                        <span>Animal Hospital</span>
+                                        <strong>48 (19.4%)</strong>
+                                    </div>
+                                    <div style="height:6px; background-color:var(--input-bg); border-radius:4px; overflow:hidden">
+                                        <div style="width:19%; height:100%; background-color:#10b981; border-radius:4px"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div style="display:flex; justify-content:space-between; margin-bottom:4px">
+                                        <span>Pet Care & Services</span>
+                                        <strong>15 (6.1%)</strong>
+                                    </div>
+                                    <div style="height:6px; background-color:var(--input-bg); border-radius:4px; overflow:hidden">
+                                        <div style="width:6%; height:100%; background-color:#f59e0b; border-radius:4px"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chart-card">
+                        <div class="chart-title">Location Breakdown</div>
+                        <div style="display:flex; flex-direction:column; gap:10px; justify-content:center; height:200px">
+                            <!-- SVG Bar Chart -->
+                            <div style="display:flex; justify-content:space-between; align-items:flex-end; height:150px; padding: 0 20px;">
+                                <div style="display:flex; flex-direction:column; align-items:center; gap:8px">
+                                    <div style="background-color:#0ea5e9; width:24px; height:90px; border-radius:4px 4px 0 0"></div>
+                                    <span style="font-size:11px; color:var(--text-secondary)">Dallas</span>
+                                </div>
+                                <div style="display:flex; flex-direction:column; align-items:center; gap:8px">
+                                    <div style="background-color:#0ea5e9; width:24px; height:65px; border-radius:4px 4px 0 0"></div>
+                                    <span style="font-size:11px; color:var(--text-secondary)">San Antonio</span>
+                                </div>
+                                <div style="display:flex; flex-direction:column; align-items:center; gap:8px">
+                                    <div style="background-color:#0ea5e9; width:24px; height:45px; border-radius:4px 4px 0 0"></div>
+                                    <span style="font-size:11px; color:var(--text-secondary)">Arlington</span>
+                                </div>
+                                <div style="display:flex; flex-direction:column; align-items:center; gap:8px">
+                                    <div style="background-color:#0ea5e9; width:24px; height:120px; border-radius:4px 4px 0 0"></div>
+                                    <span style="font-size:11px; color:var(--text-secondary)">Austin</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Discoveries list -->
+                <div class="card" style="padding: 24px; margin-bottom:30px">
+                    <h2 style="font-size:15px; font-weight:600; margin-bottom:16px">Recent Discoveries</h2>
+                    <div style="display:flex; flex-direction:column; gap:12px">
+                        <div style="display:flex; justify-content:space-between; align-items:center; padding:12px; border:1px solid var(--border-color); border-radius:var(--radius-md); background-color:var(--bg-primary)">
+                            <div>
+                                <h3 style="font-size:14px; font-weight:600">Austin Veterinary Center</h3>
+                                <p style="font-size:12px; color:var(--text-secondary)">Austin, TX &bull; contact@austinvetcenter.com</p>
+                            </div>
+                            <span style="font-size:12px; color:var(--text-secondary)">2 hours ago</span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; align-items:center; padding:12px; border:1px solid var(--border-color); border-radius:var(--radius-md); background-color:var(--bg-primary)">
+                            <div>
+                                <h3 style="font-size:14px; font-weight:600">Dallas Pet Hospital</h3>
+                                <p style="font-size:12px; color:var(--text-secondary)">Dallas, TX &bull; info@dallaspethospital.com</p>
+                            </div>
+                            <span style="font-size:12px; color:var(--text-secondary)">2 hours ago</span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; align-items:center; padding:12px; border:1px solid var(--border-color); border-radius:var(--radius-md); background-color:var(--bg-primary)">
+                            <div>
+                                <h3 style="font-size:14px; font-weight:600">Houston Animal Clinic</h3>
+                                <p style="font-size:12px; color:var(--text-secondary)">Houston, TX &bull; hello@houstonanimalclinic.com</p>
+                            </div>
+                            <span style="font-size:12px; color:var(--text-secondary)">3 hours ago</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Research Summary details card -->
+                <div class="card" style="padding: 24px;">
+                    <h2 style="font-size:15px; font-weight:600; margin-bottom:16px">Research Summary</h2>
+                    <div style="display:grid; grid-template-columns: 1fr 1fr; gap:16px; font-size:14px">
+                        <div style="display:flex; flex-direction:column; gap:6px">
+                            <span style="color:var(--text-secondary)">Query</span>
+                            <strong style="color:var(--text-primary)">Find veterinary hospitals in Texas</strong>
+                        </div>
+                        <div style="display:flex; flex-direction:column; gap:6px">
+                            <span style="color:var(--text-secondary)">Duration</span>
+                            <strong style="color:var(--text-primary)">8 minutes 32 seconds</strong>
+                        </div>
+                        <div style="display:flex; flex-direction:column; gap:6px">
+                            <span style="color:var(--text-secondary)">Started</span>
+                            <strong style="color:var(--text-primary)">June 28, 2026 at 2:15 PM</strong>
+                        </div>
+                        <div style="display:flex; flex-direction:column; gap:6px">
+                            <span style="color:var(--text-secondary)">Completed</span>
+                            <strong style="color:var(--text-primary)">June 28, 2026 at 2:24 PM</strong>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="js/navigation.js"></script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - NovaResearch AI</title>
+    
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                    </div>
+                    NovaResearch
+                </a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <i data-lucide="layout-grid"></i>
+                    Dashboard
+                </a>
+                <a href="new-research.html" class="nav-item">
+                    <i data-lucide="plus-square"></i>
+                    New Research
+                </a>
+                <a href="projects.html" class="nav-item">
+                    <i data-lucide="folder"></i>
+                    Projects
+                </a>
+                <a href="saved-results.html" class="nav-item">
+                    <i data-lucide="bookmark"></i>
+                    Saved Results
+                </a>
+                <a href="exports.html" class="nav-item">
+                    <i data-lucide="download"></i>
+                    Exports
+                </a>
+                <a href="analytics.html" class="nav-item">
+                    <i data-lucide="bar-chart-3"></i>
+                    Analytics
+                </a>
+                <a href="settings.html" class="nav-item">
+                    <i data-lucide="settings"></i>
+                    Settings
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">JD</div>
+                    <div class="user-info">
+                        <div class="user-name">John Doe</div>
+                        <div class="user-email">john@company.com</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="search-container">
+                    <i data-lucide="search" class="search-icon"></i>
+                    <input type="text" placeholder="Search projects, results...">
+                </div>
+                
+                <div class="header-actions">
+                    <button class="icon-btn theme-toggle" id="theme-toggle">
+                        <i data-lucide="moon" id="theme-icon"></i>
+                    </button>
+                    <button class="icon-btn" aria-label="Notifications">
+                        <i data-lucide="bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+                </div>
+            </header>
+
+            <div class="view-viewport">
+                <div class="view-header">
+                    <div>
+                        <h1>Settings</h1>
+                        <p class="view-subtitle">Manage your account settings and preferences</p>
+                    </div>
+                </div>
+
+                <!-- Settings Tabs Nav -->
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="profile">Profile</button>
+                    <button class="tab-btn" data-tab="workspace">Workspace</button>
+                    <button class="tab-btn" data-tab="notifications">Notifications</button>
+                    <button class="tab-btn" data-tab="theme">Theme</button>
+                    <button class="tab-btn" data-tab="api-keys">API Keys</button>
+                    <button class="tab-btn" data-tab="billing">Billing</button>
+                    <button class="tab-btn" data-tab="team">Team</button>
+                </div>
+
+                <!-- Settings Panels -->
+                <div class="tab-panels">
+                    
+                    <!-- Tab Panel: Profile -->
+                    <div class="tab-panel active" id="panel-profile">
+                        <div class="card">
+                            <div class="card-header">
+                                <h2>Profile Information</h2>
+                                <p>Update your personal information</p>
+                            </div>
+                            <div class="card-body">
+                                <div style="display:flex; align-items:center; gap:20px; margin-bottom:30px">
+                                    <div class="avatar" style="width:64px; height:64px; font-size:20px">JD</div>
+                                    <div>
+                                        <button class="btn btn-secondary" style="font-size:12px; padding:6px 12px">Change Avatar</button>
+                                        <p style="font-size:11px; color:var(--text-secondary); margin-top:6px">JPG, GIF or PNG. Max size 2MB.</p>
+                                    </div>
+                                </div>
+                                <form id="profile-form" class="settings-form">
+                                    <div class="form-group-row">
+                                        <div class="form-group">
+                                            <label for="first-name-pref">First Name</label>
+                                            <input type="text" id="first-name-pref" value="John">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="last-name-pref">Last Name</label>
+                                            <input type="text" id="last-name-pref" value="Doe">
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="email-pref">Email</label>
+                                        <input type="email" id="email-pref" value="john@company.com" disabled>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="bio-pref">Bio</label>
+                                        <input type="text" id="bio-pref" value="Market Research Manager">
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Change Password section -->
+                        <div class="card">
+                            <div class="card-header">
+                                <h2>Change Password</h2>
+                                <p>Update your password to keep your account secure</p>
+                            </div>
+                            <div class="card-body">
+                                <form onsubmit="event.preventDefault(); alert('Password updated!')" class="settings-form">
+                                    <div class="form-group">
+                                        <label>Current Password</label>
+                                        <input type="password" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>New Password</label>
+                                        <input type="password" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Confirm New Password</label>
+                                        <input type="password" required>
+                                    </div>
+                                    <button type="submit" class="btn btn-secondary" style="font-weight:600">Update Password</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab Panel: Workspace -->
+                    <div class="tab-panel" id="panel-workspace">
+                        <div class="card">
+                            <div class="card-header">
+                                <h2>Workspace Settings</h2>
+                                <p>Manage your workspace preferences</p>
+                            </div>
+                            <div class="card-body">
+                                <form id="workspace-form" class="settings-form">
+                                    <div class="form-group">
+                                        <label for="workspace-name-input">Workspace Name</label>
+                                        <input type="text" id="workspace-name-input" value="My Company">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="workspace-url-input">Workspace URL</label>
+                                        <input type="text" id="workspace-url-input" value="my-company">
+                                        <span style="font-size:11px; color:var(--text-secondary)">novaresearch.ai/my-company</span>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Save Workspace Settings</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab Panel: Notifications -->
+                    <div class="tab-panel" id="panel-notifications">
+                        <div class="card">
+                            <div class="card-header">
+                                <h2>Notification Preferences</h2>
+                                <p>Choose what updates you want to receive</p>
+                            </div>
+                            <div class="card-body">
+                                <div class="toggle-list">
+                                    <div class="toggle-item">
+                                        <div class="toggle-info">
+                                            <h3>Email Notifications</h3>
+                                            <p>Receive email updates about your research</p>
+                                        </div>
+                                        <label class="switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider"></span>
+                                        </label>
+                                    </div>
+                                    <div class="toggle-item">
+                                        <div class="toggle-info">
+                                            <h3>Research Completion</h3>
+                                            <p>Get notified when research completes</p>
+                                        </div>
+                                        <label class="switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider"></span>
+                                        </label>
+                                    </div>
+                                    <div class="toggle-item">
+                                        <div class="toggle-info">
+                                            <h3>Weekly Reports</h3>
+                                            <p>Receive weekly analytics summaries</p>
+                                        </div>
+                                        <label class="switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider"></span>
+                                        </label>
+                                    </div>
+                                    <div class="toggle-item">
+                                        <div class="toggle-info">
+                                            <h3>Marketing Emails</h3>
+                                            <p>Receive updates about new features</p>
+                                        </div>
+                                        <label class="switch">
+                                            <input type="checkbox">
+                                            <span class="slider"></span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab Panel: Theme -->
+                    <div class="tab-panel" id="panel-theme">
+                        <div class="card">
+                            <div class="card-header">
+                                <h2>Appearance</h2>
+                                <p>Customize how NovaResearch looks</p>
+                            </div>
+                            <div class="card-body">
+                                <div class="theme-options">
+                                    <div class="theme-option active" data-theme-val="light">
+                                        <div class="theme-circle light-theme-circle">
+                                            <div class="theme-inner-dot"></div>
+                                        </div>
+                                        <span>Light</span>
+                                    </div>
+                                    <div class="theme-option" data-theme-val="dark">
+                                        <div class="theme-circle dark-theme-circle">
+                                            <div class="theme-inner-dot"></div>
+                                        </div>
+                                        <span>Dark</span>
+                                    </div>
+                                    <div class="theme-option" data-theme-val="auto">
+                                        <div class="theme-circle auto-theme-circle">
+                                            <div class="theme-inner-dot"></div>
+                                        </div>
+                                        <span>Auto</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab Panel: API Keys -->
+                    <div class="tab-panel" id="panel-api-keys">
+                        <div class="card">
+                            <div class="card-header">
+                                <h2>API Keys</h2>
+                                <p>Manage your API keys for integrations</p>
+                            </div>
+                            <div class="card-body">
+                                <div class="api-keys-list" id="api-keys-container"></div>
+                                <button class="btn btn-primary" id="btn-create-api-key">Create New API Key</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab Panel: Billing -->
+                    <div class="tab-panel" id="panel-billing">
+                        <div class="card">
+                            <div class="card-header">
+                                <h2>Current Plan</h2>
+                                <p>You are currently on the Professional plan</p>
+                            </div>
+                            <div class="card-body">
+                                <div class="plan-card">
+                                    <div class="plan-info">
+                                        <div class="plan-name-row">
+                                            <span class="plan-name">Professional</span>
+                                            <span class="plan-badge">Current Plan</span>
+                                        </div>
+                                        <div class="plan-price">
+                                            <strong>$149</strong>/month
+                                        </div>
+                                        <div class="plan-details">500 research queries/month</div>
+                                    </div>
+                                    <button class="btn btn-secondary">Change Plan</button>
+                                </div>
+
+                                <div class="payment-method-section">
+                                    <h3>Payment Method</h3>
+                                    <div class="payment-method-row">
+                                        <div class="payment-card-info">
+                                            <div class="card-icon">
+                                                <i data-lucide="credit-card"></i>
+                                            </div>
+                                            <div class="card-digits">
+                                                <span class="dots">•••• •••• ••••</span> 4242
+                                                <div class="card-expiry">Expires 12/2026</div>
+                                            </div>
+                                        </div>
+                                        <button class="btn btn-secondary">Update</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab Panel: Team -->
+                    <div class="tab-panel" id="panel-team">
+                        <div class="card">
+                            <div class="card-header">
+                                <h2>Team Members</h2>
+                                <p>Manage your team and their permissions</p>
+                            </div>
+                            <div class="card-body">
+                                <div class="team-list" id="team-list-container"></div>
+                                <button class="btn btn-primary" id="btn-invite-member">Invite Team Member</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="js/navigation.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - NovaResearch AI</title>
+    
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                    </div>
+                    NovaResearch
+                </a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <i data-lucide="layout-grid"></i>
+                    Dashboard
+                </a>
+                <a href="new-research.html" class="nav-item">
+                    <i data-lucide="plus-square"></i>
+                    New Research
+                </a>
+                <a href="projects.html" class="nav-item">
+                    <i data-lucide="folder"></i>
+                    Projects
+                </a>
+                <a href="saved-results.html" class="nav-item">
+                    <i data-lucide="bookmark"></i>
+                    Saved Results
+                </a>
+                <a href="exports.html" class="nav-item">
+                    <i data-lucide="download"></i>
+                    Exports
+                </a>
+                <a href="analytics.html" class="nav-item">
+                    <i data-lucide="bar-chart-3"></i>
+                    Analytics
+                </a>
+                <a href="settings.html" class="nav-item">
+                    <i data-lucide="settings"></i>
+                    Settings
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">JD</div>
+                    <div class="user-info">
+                        <div class="user-name">John Doe</div>
+                        <div class="user-email">john@company.com</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="search-container">
+                    <i data-lucide="search" class="search-icon"></i>
+                    <input type="text" placeholder="Search projects, results...">
+                </div>
+                
+                <div class="header-actions">
+                    <button class="icon-btn theme-toggle" id="theme-toggle">
+                        <i data-lucide="moon" id="theme-icon"></i>
+                    </button>
+                    <button class="icon-btn" aria-label="Notifications">
+                        <i data-lucide="bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+                </div>
+            </header>
+
+            <div class="view-viewport">
+                <div class="view-header">
+                    <div>
+                        <h1>Dashboard</h1>
+                        <p class="view-subtitle">Welcome back, John! Here's your research overview.</p>
+                    </div>
+                    <button class="btn btn-primary" onclick="window.location.href='new-research.html'">
+                        <i data-lucide="plus"></i> New Research
+                    </button>
+                </div>
+
+                <!-- Stats Cards Row -->
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Research Jobs</span>
+                            <div class="metric-icon-wrapper"><i data-lucide="search"></i></div>
+                        </div>
+                        <div class="metric-value">47</div>
+                        <span class="metric-trend trend-up"><i data-lucide="arrow-up-right"></i> +12% <span style="color:var(--text-secondary); font-weight:400">from last month</span></span>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Websites Scanned</span>
+                            <div class="metric-icon-wrapper" style="background-color:#f0fdf4; color:#10b981"><i data-lucide="globe"></i></div>
+                        </div>
+                        <div class="metric-value">12,847</div>
+                        <span class="metric-trend trend-up"><i data-lucide="arrow-up-right"></i> +23% <span style="color:var(--text-secondary); font-weight:400">from last month</span></span>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Leads Found</span>
+                            <div class="metric-icon-wrapper" style="background-color:#e0f2fe; color:#0284c7"><i data-lucide="users"></i></div>
+                        </div>
+                        <div class="metric-value">3,291</div>
+                        <span class="metric-trend trend-up"><i data-lucide="arrow-up-right"></i> +18% <span style="color:var(--text-secondary); font-weight:400">from last month</span></span>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Emails Extracted</span>
+                            <div class="metric-icon-wrapper" style="background-color:#fdf2f8; color:#db2777"><i data-lucide="mail"></i></div>
+                        </div>
+                        <div class="metric-value">2,847</div>
+                        <span class="metric-trend trend-up"><i data-lucide="arrow-up-right"></i> +31% <span style="color:var(--text-secondary); font-weight:400">from last month</span></span>
+                    </div>
+                </div>
+
+                <!-- Custom Charts Grid -->
+                <div class="charts-grid">
+                    <div class="chart-card">
+                        <div class="chart-title">Research Activity</div>
+                        <!-- SVG Line graph representing activity wave -->
+                        <div style="height: 250px; display: flex; flex-direction: column; justify-content: space-between;">
+                            <svg viewBox="0 0 500 200" width="100%" height="180">
+                                <defs>
+                                    <linearGradient id="gradient-line" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.3"></stop>
+                                        <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.00"></stop>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M 0 130 C 50 80, 70 120, 120 70 C 170 20, 200 150, 250 80 C 300 10, 330 180, 390 140 C 450 100, 480 50, 500 70 L 500 200 L 0 200 Z" fill="url(#gradient-line)"></path>
+                                <path d="M 0 130 C 50 80, 70 120, 120 70 C 170 20, 200 150, 250 80 C 300 10, 330 180, 390 140 C 450 100, 480 50, 500 70" fill="none" stroke="#0ea5e9" stroke-width="3"></path>
+                                <circle cx="250" cy="80" r="5" fill="#0ea5e9"></circle>
+                            </svg>
+                            <div style="display:flex; justify-content:space-between; font-size:12px; color:var(--text-secondary); padding: 0 10px;">
+                                <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chart-card">
+                        <div class="chart-title">Industry Distribution</div>
+                        <!-- SVG Pie/Doughnut Chart -->
+                        <div style="display:flex; align-items:center; justify-content:center; gap:30px; height:200px">
+                            <svg viewBox="0 0 100 100" width="150" height="150">
+                                <circle cx="50" cy="50" r="40" fill="transparent" stroke="#0ea5e9" stroke-width="20" stroke-dasharray="125 251" stroke-dashoffset="0"></circle>
+                                <circle cx="50" cy="50" r="40" fill="transparent" stroke="#10b981" stroke-width="20" stroke-dasharray="60 251" stroke-dashoffset="-125"></circle>
+                                <circle cx="50" cy="50" r="40" fill="transparent" stroke="#f59e0b" stroke-width="20" stroke-dasharray="40 251" stroke-dashoffset="-185"></circle>
+                                <circle cx="50" cy="50" r="40" fill="transparent" stroke="#8b5cf6" stroke-width="20" stroke-dasharray="26 251" stroke-dashoffset="-225"></circle>
+                            </svg>
+                            <div style="display:flex; flex-direction:column; gap:8px; font-size:12px">
+                                <div style="display:flex; align-items:center; gap:6px"><span style="width:10px; height:10px; background-color:#0ea5e9; border-radius:2px"></span> Healthcare</div>
+                                <div style="display:flex; align-items:center; gap:6px"><span style="width:10px; height:10px; background-color:#10b981; border-radius:2px"></span> Tech SaaS</div>
+                                <div style="display:flex; align-items:center; gap:6px"><span style="width:10px; height:10px; background-color:#f59e0b; border-radius:2px"></span> Retail</div>
+                                <div style="display:flex; align-items:center; gap:6px"><span style="width:10px; height:10px; background-color:#8b5cf6; border-radius:2px"></span> Others</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Projects List/Table -->
+                <div class="card" style="padding: 24px; margin-bottom: 30px;">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 20px;">
+                        <h2 style="font-size:16px; font-weight:600">Recent Projects</h2>
+                        <button class="btn btn-secondary" onclick="window.location.href='projects.html'" style="font-size:12px; padding: 6px 12px">View All <i data-lucide="arrow-right" style="width:12px; height:12px"></i></button>
+                    </div>
+
+                    <div class="table-wrapper">
+                        <table class="custom-table">
+                            <thead>
+                                <tr>
+                                    <th>Project Query</th>
+                                    <th>Status</th>
+                                    <th>Leads Found</th>
+                                    <th>Last Run</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td style="font-weight:600">Veterinary Hospitals in Texas</td>
+                                    <td><span class="status-badge status-completed"><span style="width:6px; height:6px; background-color:#059669; border-radius:50%"></span> Completed</span></td>
+                                    <td>247 results</td>
+                                    <td>2 hours ago</td>
+                                    <td><a href="projects.html" class="btn btn-secondary" style="font-size:12px; padding: 6px 12px">View Results</a></td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:600">AI Startups in Nigeria</td>
+                                    <td>
+                                        <span class="status-badge status-running"><span style="width:6px; height:6px; background-color:#2563eb; border-radius:50%"></span> In Progress</span>
+                                        <!-- Custom animated mini-bar -->
+                                        <div style="width:80px; height:4px; background-color:#e2e8f0; border-radius:4px; margin-top:4px; overflow:hidden">
+                                            <div style="width:60%; height:100%; background-color:#2563eb; border-radius:4px"></div>
+                                        </div>
+                                    </td>
+                                    <td>89 results</td>
+                                    <td>Running</td>
+                                    <td><button class="btn btn-secondary" disabled style="font-size:12px; padding: 6px 12px">View Progress</button></td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:600">Universities in Canada</td>
+                                    <td><span class="status-badge status-completed"><span style="width:6px; height:6px; background-color:#059669; border-radius:50%"></span> Completed</span></td>
+                                    <td>156 results</td>
+                                    <td>5 hours ago</td>
+                                    <td><a href="projects.html" class="btn btn-secondary" style="font-size:12px; padding: 6px 12px">View Results</a></td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:600">Tech Companies in Berlin</td>
+                                    <td><span class="status-badge status-completed"><span style="width:6px; height:6px; background-color:#059669; border-radius:50%"></span> Completed</span></td>
+                                    <td>342 results</td>
+                                    <td>1 day ago</td>
+                                    <td><a href="projects.html" class="btn btn-secondary" style="font-size:12px; padding: 6px 12px">View Results</a></td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:600">E-commerce Platforms in SEA</td>
+                                    <td><span class="status-badge status-queued"><span style="width:6px; height:6px; background-color:#d97706; border-radius:50%"></span> Queued</span></td>
+                                    <td>0 results</td>
+                                    <td>Queued</td>
+                                    <td><button class="btn btn-secondary" disabled style="font-size:12px; padding: 6px 12px">Pending</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Quick Actions row at the bottom -->
+                <div class="quick-actions-row">
+                    <a href="new-research.html" class="action-card">
+                        <div class="action-card-icon"><i data-lucide="search"></i></div>
+                        <h3>Start New Research</h3>
+                        <p>Begin a new research project with autonomous AI assistant support.</p>
+                    </a>
+                    <a href="analytics.html" class="action-card">
+                        <div class="action-card-icon" style="background-color:#ecfdf5; color:#10b981"><i data-lucide="bar-chart-2"></i></div>
+                        <h3>View Analytics</h3>
+                        <p>Explore conversion reports, search accuracy, and crawled website limits.</p>
+                    </a>
+                    <a href="exports.html" class="action-card">
+                        <div class="action-card-icon" style="background-color:#fdf2f8; color:#db2777"><i data-lucide="download"></i></div>
+                        <h3>Export Data</h3>
+                        <p>Download your collected databases in CSV, Excel, and JSON formats.</p>
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="js/navigation.js"></script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saved Results - NovaResearch AI</title>
+    
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                    </div>
+                    NovaResearch
+                </a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <i data-lucide="layout-grid"></i>
+                    Dashboard
+                </a>
+                <a href="new-research.html" class="nav-item">
+                    <i data-lucide="plus-square"></i>
+                    New Research
+                </a>
+                <a href="projects.html" class="nav-item">
+                    <i data-lucide="folder"></i>
+                    Projects
+                </a>
+                <a href="saved-results.html" class="nav-item">
+                    <i data-lucide="bookmark"></i>
+                    Saved Results
+                </a>
+                <a href="exports.html" class="nav-item">
+                    <i data-lucide="download"></i>
+                    Exports
+                </a>
+                <a href="analytics.html" class="nav-item">
+                    <i data-lucide="bar-chart-3"></i>
+                    Analytics
+                </a>
+                <a href="settings.html" class="nav-item">
+                    <i data-lucide="settings"></i>
+                    Settings
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">JD</div>
+                    <div class="user-info">
+                        <div class="user-name">John Doe</div>
+                        <div class="user-email">john@company.com</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="search-container">
+                    <i data-lucide="search" class="search-icon"></i>
+                    <input type="text" placeholder="Search projects, results...">
+                </div>
+                
+                <div class="header-actions">
+                    <button class="icon-btn theme-toggle" id="theme-toggle">
+                        <i data-lucide="moon" id="theme-icon"></i>
+                    </button>
+                    <button class="icon-btn" aria-label="Notifications">
+                        <i data-lucide="bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+                </div>
+            </header>
+
+            <div class="view-viewport">
+                <div class="view-header">
+                    <div>
+                        <h1>Research Results</h1>
+                        <p class="view-subtitle">Veterinary Hospitals in Texas - 247 results</p>
+                    </div>
+                    <div style="display:flex; gap:10px">
+                        <button class="btn btn-secondary"><i data-lucide="star"></i> Save</button>
+                    </div>
+                </div>
+
+                <!-- Stats cards row -->
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Total Results</span>
+                            <div class="metric-icon-wrapper"><i data-lucide="file-spreadsheet"></i></div>
+                        </div>
+                        <div class="metric-value">247</div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Emails Found</span>
+                            <div class="metric-icon-wrapper" style="background-color:#e0f2fe; color:#0284c7"><i data-lucide="mail"></i></div>
+                        </div>
+                        <div class="metric-value">156</div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Phone Numbers</span>
+                            <div class="metric-icon-wrapper" style="background-color:#f0fdf4; color:#10b981"><i data-lucide="phone"></i></div>
+                        </div>
+                        <div class="metric-value">189</div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Success Rate</span>
+                            <div class="metric-icon-wrapper" style="background-color:#fdf2f8; color:#db2777"><i data-lucide="check"></i></div>
+                        </div>
+                        <div class="metric-value">87%</div>
+                    </div>
+                </div>
+
+                <!-- Results Table Card -->
+                <div class="card" style="padding: 24px;">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 20px; flex-wrap:wrap; gap:12px">
+                        <div style="display:flex; gap:6px">
+                            <button class="btn btn-secondary active" style="font-size:12px; padding:6px 12px">All Results (8)</button>
+                        </div>
+                        <div style="display:flex; gap:10px">
+                            <div class="search-container" style="width:240px">
+                                <i data-lucide="search" class="search-icon"></i>
+                                <input type="text" placeholder="Search results..." style="padding: 6px 12px 6px 36px; font-size:12px">
+                            </div>
+                            <button class="btn btn-secondary" style="font-size:12px; padding:6px 12px"><i data-lucide="filter"></i> Filter</button>
+                            <button class="btn btn-primary" onclick="window.location.href='exports.html'" style="font-size:12px; padding:6px 12px"><i data-lucide="download"></i> Export</button>
+                        </div>
+                    </div>
+
+                    <div class="table-wrapper">
+                        <table class="custom-table">
+                            <thead>
+                                <tr>
+                                    <th style="width: 40px"><input type="checkbox"></th>
+                                    <th>Business Name</th>
+                                    <th>Website</th>
+                                    <th>Email</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td style="font-weight:600">Austin Veterinary Center</td>
+                                    <td><a href="http://www.austinvetcenter.com" target="_blank" style="color:var(--brand-primary); text-decoration:none">www.austinvetcenter.com <i data-lucide="external-link" style="width:10px; height:10px; vertical-align:middle"></i></a></td>
+                                    <td><span style="display:flex; align-items:center; gap:6px"><i data-lucide="mail" style="width:14px; height:14px; color:var(--text-secondary)"></i> contact@austinvetcenter.com</span></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td style="font-weight:600">Dallas Pet Hospital</td>
+                                    <td><a href="http://www.dallaspethospital.com" target="_blank" style="color:var(--brand-primary); text-decoration:none">www.dallaspethospital.com <i data-lucide="external-link" style="width:10px; height:10px; vertical-align:middle"></i></a></td>
+                                    <td><span style="display:flex; align-items:center; gap:6px"><i data-lucide="mail" style="width:14px; height:14px; color:var(--text-secondary)"></i> info@dallaspethospital.com</span></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td style="font-weight:600">Houston Animal Clinic</td>
+                                    <td><a href="http://www.houstonanimalclinic.com" target="_blank" style="color:var(--brand-primary); text-decoration:none">www.houstonanimalclinic.com <i data-lucide="external-link" style="width:10px; height:10px; vertical-align:middle"></i></a></td>
+                                    <td><span style="display:flex; align-items:center; gap:6px"><i data-lucide="mail" style="width:14px; height:14px; color:var(--text-secondary)"></i> hello@houstonanimalclinic.com</span></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td style="font-weight:600">San Antonio Vet Services</td>
+                                    <td><a href="http://www.savetservices.com" target="_blank" style="color:var(--brand-primary); text-decoration:none">www.savetservices.com <i data-lucide="external-link" style="width:10px; height:10px; vertical-align:middle"></i></a></td>
+                                    <td><span style="display:flex; align-items:center; gap:6px"><i data-lucide="mail" style="width:14px; height:14px; color:var(--text-secondary)"></i> contact@savetservices.com</span></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td style="font-weight:600">Fort Worth Pet Care</td>
+                                    <td><a href="http://www.fwpetcare.com" target="_blank" style="color:var(--brand-primary); text-decoration:none">www.fwpetcare.com <i data-lucide="external-link" style="width:10px; height:10px; vertical-align:middle"></i></a></td>
+                                    <td><span style="display:flex; align-items:center; gap:6px"><i data-lucide="mail" style="width:14px; height:14px; color:var(--text-secondary)"></i> info@fwpetcare.com</span></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td style="font-weight:600">El Paso Animal Hospital</td>
+                                    <td><a href="http://www.elpasoanimal.com" target="_blank" style="color:var(--brand-primary); text-decoration:none">www.elpasoanimal.com <i data-lucide="external-link" style="width:10px; height:10px; vertical-align:middle"></i></a></td>
+                                    <td><span style="display:flex; align-items:center; gap:6px"><i data-lucide="mail" style="width:14px; height:14px; color:var(--text-secondary)"></i> contact@elpasoanimal.com</span></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td style="font-weight:600">Arlington Veterinary Clinic</td>
+                                    <td><a href="http://www.arlingtonvetclinic.com" target="_blank" style="color:var(--brand-primary); text-decoration:none">www.arlingtonvetclinic.com <i data-lucide="external-link" style="width:10px; height:10px; vertical-align:middle"></i></a></td>
+                                    <td><span style="display:flex; align-items:center; gap:6px"><i data-lucide="mail" style="width:14px; height:14px; color:var(--text-secondary)"></i> hello@arlingtonvetclinic.com</span></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td style="font-weight:600">Plano Pet Hospital</td>
+                                    <td><a href="http://www.planopethospital.com" target="_blank" style="color:var(--brand-primary); text-decoration:none">www.planopethospital.com <i data-lucide="external-link" style="width:10px; height:10px; vertical-align:middle"></i></a></td>
+                                    <td><span style="display:flex; align-items:center; gap:6px"><i data-lucide="mail" style="width:14px; height:14px; color:var(--text-secondary)"></i> info@planopethospital.com</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px; flex-wrap:wrap; gap:12px; font-size:13px; color:var(--text-secondary)">
+                        <span>Showing 1-8 of 247 results</span>
+                        <div style="display:flex; gap:4px">
+                            <button class="btn btn-secondary" style="font-size:12px; padding: 4px 10px">Previous</button>
+                            <button class="btn btn-secondary active" style="font-size:12px; padding: 4px 10px">1</button>
+                            <button class="btn btn-secondary" style="font-size:12px; padding: 4px 10px">2</button>
+                            <button class="btn btn-secondary" style="font-size:12px; padding: 4px 10px">3</button>
+                            <span style="padding:4px 8px">...</span>
+                            <button class="btn btn-secondary" style="font-size:12px; padding: 4px 10px">31</button>
+                            <button class="btn btn-secondary" style="font-size:12px; padding: 4px 10px">Next</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="js/navigation.js"></script>
+</body>
+</html>
